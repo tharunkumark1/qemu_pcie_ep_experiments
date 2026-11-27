@@ -1,0 +1,28 @@
+#!/bin/sh
+# Minimal init for the pcie-ep-demo learning VM.
+
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+mount -t devtmpfs devtmpfs /dev 2>/dev/null || /sbin/mdev -s
+
+echo
+echo "=== pcie-ep-demo tiny Linux is up ==="
+echo "Kernel: $(uname -r)"
+echo
+
+## Load the demo driver. This triggers MMIO, IRQ and DMA transactions.
+#if [ -f /root/pcie_ep_demo.ko ]; then
+#    echo "Loading pcie_ep_demo.ko..."
+#    insmod /root/pcie_ep_demo.ko
+#fi
+
+echo
+echo "Useful commands:"
+echo "  dmesg | grep pcie_ep_demo"
+echo "  rmmod pcie_ep_demo && insmod /root/pcie_ep_demo.ko"
+echo "  cat /proc/interrupts | grep pcie"
+echo
+exec /bin/sh
+EOF
+chmod +x /home/tharun/workspaces/my_experiments/qemu_exp/rootfs/init
+echo done

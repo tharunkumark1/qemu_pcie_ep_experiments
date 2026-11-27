@@ -1,0 +1,32 @@
+# Build artifacts
+qemu-build/
+arm64/qemu-build/
+*.ko
+*.o
+*.cpio.gz
+*.deb
+
+# Downloaded/generated dependencies
+qemu-dev/
+arm64/downloads/
+arm64/toolchain/
+arm64/kernel/
+arm64/kernel-headers-*/
+arm64/lspci_stage/
+vmlinuz/
+
+# QEMU source tree except tracked edits
+qemu-src/qemu-6.2.0/*
+!qemu-src/qemu-6.2.0/hw/
+qemu-src/qemu-6.2.0/hw/*
+!qemu-src/qemu-6.2.0/hw/misc/
+qemu-src/qemu-6.2.0/hw/misc/*
+!qemu-src/qemu-6.2.0/hw/misc/pcie_ep_demo.c
+!qemu-src/qemu-6.2.0/hw/misc/meson.build
+!qemu-src/qemu-6.2.0/hw/misc/Kconfig
+
+qemu-src/pcie_ep_demo.c
+.vscode/
+
+qemu-src/compile_commands.json
+qemu-src/*.tar.xz

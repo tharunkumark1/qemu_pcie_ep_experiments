@@ -30,3 +30,41 @@ qemu-src/pcie_ep_demo.c
 
 qemu-src/compile_commands.json
 qemu-src/*.tar.xz
+
+# Generated rootfs contents
+rootfs/bin/
+rootfs/lib/
+rootfs/lib64/
+rootfs/sbin/
+rootfs/usr/
+rootfs/root/
+rootfs/dev/
+rootfs/proc/
+rootfs/sys/
+rootfs/tmp/
+arm64/rootfs/bin/
+arm64/rootfs/lib/
+arm64/rootfs/lib64/
+arm64/rootfs/sbin/
+arm64/rootfs/usr/
+arm64/rootfs/root/
+arm64/rootfs/dev/
+arm64/rootfs/proc/
+arm64/rootfs/sys/
+arm64/rootfs/tmp/
+
+# Kernel module build artifacts
+driver/.*.cmd
+driver/*.mod
+driver/*.mod.c
+driver/Module.symvers
+driver/modules.order
+driver/compile_commands.json
+driver/.cache/
+arm64/driver/.*.cmd
+arm64/driver/*.mod
+arm64/driver/*.mod.c
+arm64/driver/Module.symvers
+arm64/driver/modules.order
+arm64/driver/compile_commands.json
+arm64/driver/.cache/
